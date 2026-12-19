@@ -96,7 +96,22 @@ Open http://localhost:5173 in your browser.
 
 ## Application Screenshots
 
-Screenshots will be added here.
+## Application Screenshots
+
+### Dashboard
+![TaskFlow Dashboard](screenshots/dashboard.png)
+
+### Projects
+![Projects Management](screenshots/projects.png)
+
+### Tasks
+![Task Management](screenshots/tasks.png)
+
+### Kanban Board
+![Kanban Board](screenshots/kanban.png)
+
+### Team Management
+![Team Management](screenshots/team.png)
 
 ## Code0 Extension Usage
 
@@ -115,3 +130,4 @@ Document 3–5 genuine Code0 activities, including:
 ## Author
 
 Developed as a MERN Stack Software Developer Internship assessment project.
+
